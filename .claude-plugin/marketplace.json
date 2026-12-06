@@ -1,0 +1,14 @@
+{
+  "name": "seongbeen-plugins",
+  "description": "Personal Claude Code plugins",
+  "owner": {
+    "name": "seongbeenkim"
+  },
+  "plugins": [
+    {
+      "name": "setup-advisor",
+      "source": "./plugins/setup-advisor",
+      "description": "Recommend and apply Claude Code setup (CLAUDE.md, rules, skills, hooks) by scope after confirmation"
+    }
+  ]
+}

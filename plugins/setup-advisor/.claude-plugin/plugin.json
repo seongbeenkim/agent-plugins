@@ -1,0 +1,14 @@
+{
+  "name": "setup-advisor",
+  "version": "0.1.0",
+  "description": "Recommend where to record Claude Code setup (CLAUDE.md, CLAUDE.local.md, rules, skills, hooks, settings) by user-global, project-shared, or project-personal scope, and apply it after the user confirms",
+  "author": {
+    "name": "seongbeenkim"
+  },
+  "keywords": [
+    "claude-md",
+    "rules",
+    "skills",
+    "setup"
+  ]
+}
